@@ -24,6 +24,24 @@ exists but a local doesn't, the global value will act as a "default",
 although when issuing the above commands the global "default" would *not* 
 be displayed using the local version of the command.
 
+#### Identity
+
+As a contributor to a project it is important that your commits are tied
+to an identity.  This is done by using your name and email.  In some 
+systems these values are defaulted to whatever the system provides, but it
+is often preferable to provide these values at the global level for 
+consistencies sake.  I personally find this a good idea as I make 
+contributions from multiple systems that use different operating systems
+and thus those default values could, and most likely would, differ.
+Therefore I find the following commands useful:
+
+    $ git config --global user.name "Louis Zirkel III"
+    $ git config --global user.email "louis.zirkel@lumen.com"
+
+The specific values used would obviously change if someone else were to use
+these commands, but this effectively sets your identity for commits into
+your project repositories.
+
 #### Paging
 
 I find it useful to have some commands run through a pager and others not,
